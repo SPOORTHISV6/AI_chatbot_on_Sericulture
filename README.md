@@ -1,4 +1,5 @@
 # AI Chatbot on Sericulture
+Updated README for better clarity and setup instructions.
 
 ## 📌 Overview
 
